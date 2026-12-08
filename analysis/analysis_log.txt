@@ -1,0 +1,21 @@
+timescale = 1e-12 s, 416 VCD ids
+Analog signal: vsdbabysoc_tb.uut.dac.OUT
+f_CLK = 28.2358 MHz, f_REF = 3.5295 MHz (CLK/REF = 8.00)
+Resampled at fs = 903.546 MHz (32 x f_CLK), N = 76767, window = 84.96 us, df = 11770.0 Hz
+
+Measured fundamental ~ 70.620 kHz
+Top spectral peaks:
+        11.770 kHz    -32.21 dB   (=   0.17 x fund)
+        70.620 kHz      1.09 dB   (=   1.00 x fund)
+       129.470 kHz    -11.67 dB   (=   1.83 x fund)
+       200.090 kHz    -17.53 dB   (=   2.83 x fund)
+       270.710 kHz    -23.00 dB   (=   3.83 x fund)
+       329.560 kHz    -27.66 dB   (=   4.67 x fund)
+       400.179 kHz    -29.96 dB   (=   5.67 x fund)
+       470.799 kHz    -32.14 dB   (=   6.67 x fund)
+       541.419 kHz    -35.64 dB   (=   7.67 x fund)
+      5637.823 kHz    -36.52 dB   (=  79.83 x fund)
+
+Strongest component near f_CLK: 22.5984 MHz, -48.46 dB (-49.5 dB vs fundamental)
+
+Saved plots + CSV in analysis/

@@ -1,0 +1,11 @@
+fs = 903.546 MHz, start = 7.90 us, window = 74.55 us = 5 periods, df = 13.41 kHz
+1 13.41 kHz  -241.6 dB
+2 26.83 kHz  -241.6 dB
+3 40.24 kHz  -241.6 dB
+4 53.65 kHz  -241.6 dB
+5 67.07 kHz     0.0 dB  (fundamental)
+6 80.48 kHz  -241.6 dB
+7 93.90 kHz  -241.6 dB
+8 107.31 kHz  -241.6 dB
+9 120.72 kHz  -241.6 dB
+10 134.14 kHz   -12.4 dB  (second harmonic)
